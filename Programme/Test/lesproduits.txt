@@ -1,0 +1,20 @@
+frites,2.5,250
+BigMac,10.5,400
+CheeseBurger,9.3,340
+Entrecote,15,300
+Moussaka,13,250
+Pizza,12.0,500
+Tacos,8.5,350
+Kebab,7.5,330
+Salade Cesar,10.0,220
+Nuggets,6.0,150
+HotDog,5.0,200
+CroqueMonsieur,4.5,180
+Lasagne,11.0,370
+Raviolis,9.2,300
+Poulet Roti,14.0,600
+Cordon Bleu,8.0,400
+Steak Frites,18.0,450
+Poisson Pané,12.5,250
+Paella,16.0,480
+Sushi Box,20.0,300
